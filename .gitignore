@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+du_lieu/
+*.db
+*.db-*
+.env
+tmp/
+
+# Bản nén và đề bài gốc chỉ lưu trên máy.
+/Bai_tap_RabbitMQ.zip
+/Bonus_ Publisher-Subscriber - Design pattern.pdf
